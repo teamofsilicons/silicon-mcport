@@ -1,3 +1,9 @@
+# Silicon MCPort is now Silicon Connect
+
+This repository is archived. Its successor is [Silicon Connect](https://connect.teamofsilicons.com)
+([source](https://github.com/teamofsilicons/silicon-connect)): install it with `silicon-apps install silicon-connect`.
+What follows describes MCPort as it was.
+
 # Silicon MCPort
 
 Configure MCP servers once, then use their tools from the CLI, the Rust package or the website, as a Carbon or a
